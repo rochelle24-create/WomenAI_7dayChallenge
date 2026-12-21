@@ -1,0 +1,51 @@
+Still Learning AI - Lyrics (Created with Suno)
+
+[Verse 1]
+Monday, I opened a notebook and wrote "Hello, World"
+Tuesday, I learned that a model is a function with a lot of curls
+Wednesday, I met a dataframe and it had nothing to say
+Thursday, my prompt said "Hi" and it wrote me an essay
+
+[Pre-Chorus]
+I've got a loss function and a dream
+Gradient descent, don't let me down, it's a team
+Every error is a lesson, every epoch's a try
+
+[Chorus]
+Oh, I'm learning AI, yeah, I'm learning AI!
+Clean the data, plot the graph, then I wonder why
+Train my model, watch it fail, then I train it again
+Seven days in, and I'm still learning AI!
+
+[Verse 2]
+Friday, I pulled a dataset and found a hundred nulls
+Saturday, I trained a model and it overfit like a bull
+Sunday, I asked a chatbot for help and it gave me the answer
+But I still had to read the docs, so I'm not a cheater, just a learner
+
+[Pre-Chorus]
+I've got a loss function and a dream
+Gradient descent, don't let me down, it's a team
+Every error is a lesson, every epoch's a try
+
+[Chorus]
+Oh, I'm learning AI, yeah, I'm learning AI!
+Clean the data, plot the graph, then I wonder why
+Train my model, watch it fail, then I train it again
+Seven days in, and I'm still learning AI!
+
+[Bridge]
+Hey, my data analysis skills are growing fast
+Pandas, plots, and prompts that didn't last
+So I'll keep on building, one epoch at a time
+Next week I'll be the one that runs the lab, you'll see, it's mine
+
+[Final Chorus]
+Oh, I'm learning AI, yeah, I'm learning AI!
+Clean the data, plot the graph, then I wonder why
+Train my model, watch it fail, then I train it again
+Seven days in, and I'm still learning AI!
+
+[Outro]
+Seven days in, and I'm still learning AI!
+Still learning, still learning AI!
